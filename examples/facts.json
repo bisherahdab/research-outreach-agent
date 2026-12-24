@@ -1,0 +1,10 @@
+{
+  "note": "Fictional person and company. Any resemblance is accidental.",
+  "facts": [
+    { "id": "F1", "date": "2026-01-10", "text": "Led the launch of a scheduling product used by 40 clinics." },
+    { "id": "F2", "date": "2026-02-02", "text": "Led the launch of a scheduling product used by 32 clinics.", "replaces": "F1" },
+    { "id": "F3", "date": "2026-01-10", "text": "Managed a team of 6 product managers." },
+    { "id": "F4", "date": "2026-01-12", "text": "Reduced average booking time by 18%." }
+  ],
+  "neverClaim": ["machine learning engineer", "HIPAA certified"]
+}

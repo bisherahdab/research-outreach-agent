@@ -1,0 +1,14 @@
+{
+  "name": "research-outreach-agent",
+  "version": "1.0.0",
+  "description": "An outreach agent workflow with verified facts, a claim checker and human approval gates",
+  "type": "commonjs",
+  "scripts": {
+    "check": "node src/cli.js check",
+    "approve": "node src/cli.js approve",
+    "build": "node src/cli.js build",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "docx": "^9.0.0" }
+}

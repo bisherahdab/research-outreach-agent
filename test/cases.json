@@ -1,0 +1,10 @@
+[
+  { "name": "accepts a sourced claim", "paragraph": { "text": "Used by 32 clinics.", "sources": ["F2"] }, "expect": [] },
+  { "name": "accepts an opinion without a source", "paragraph": { "text": "Growth makes scheduling harder.", "opinion": true }, "expect": [] },
+  { "name": "rejects a claim without a source", "paragraph": { "text": "I led a large team." }, "expect": ["no-source"] },
+  { "name": "rejects a source that does not exist", "paragraph": { "text": "I led a team.", "sources": ["F99"] }, "expect": ["unknown-source"] },
+  { "name": "rejects a fact that was corrected", "paragraph": { "text": "Used by 40 clinics.", "sources": ["F1"] }, "expect": ["outdated-source"] },
+  { "name": "rejects an inflated number", "paragraph": { "text": "Cut booking time by 25%.", "sources": ["F4"] }, "expect": ["unsupported-number"] },
+  { "name": "rejects a banned claim, even as an opinion", "paragraph": { "text": "I am HIPAA certified.", "opinion": true }, "expect": ["never-claim"] },
+  { "name": "reports every problem at once", "paragraph": { "text": "A machine learning engineer with 50 clinics.", "sources": ["F1"] }, "expect": ["outdated-source", "unsupported-number", "never-claim"] }
+]
